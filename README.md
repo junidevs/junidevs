@@ -1,80 +1,151 @@
-### Hi there 👋 I'm **Damian**
+<div align="center">
 
-**Senior Frontend Engineer | Tech Lead | Logistics & E-commerce Architect**
+<img src="./assets/coding-cat.gif" width="340" alt="Pixel-art ginger cat typing on a laptop" />
 
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damian-s-a421281a5/)
-[![GitHub](https://img.shields.io/badge/Follow-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/junidevs)
+# Damian Szczutkowski
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=Lead+Frontend+Engineer+%40+Deutsche+Bahn;Fullstack%3A+React+%C2%B7+Next.js+%C2%B7+NestJS;Microfrontends+%C2%B7+SDUI+%C2%B7+Architecture;8%2B+years+%C2%B7+ex-Nokia%2C+PwC%2C+Deloitte" alt="Lead Frontend Engineer, Fullstack, Frontend Architecture" />
 
-### 👨‍💻 About Me
+**Lead Frontend Engineer · Fullstack (Node.js / NestJS) · Frontend Architecture**
 
-I am a **Product-Minded Tech Lead** with over **7 years of experience** architecting high-scale web applications. My core expertise lies in the **Logistics, Supply Chain, and E-commerce** sectors.
+Deutsche Bahn · Nokia · PwC · Deloitte · Parloa
 
-I have spent years building and optimizing ecosystems that integrate with industry giants like **InPost, DHL, DPD, Amazon, Allegro, Uber, and Glovo**. I specialize in translating complex logistic processes (Last Mile, TMS, WMS) into seamless, high-performance **Microfrontend Architectures**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Damian_Szczutkowski-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damian-s-a421281a5/)
+[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:damianszczutkowski188@gmail.com)
+![Location](https://img.shields.io/badge/Bydgoszcz%2C_Poland-Remote_%2F_Hybrid-555555?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-Beyond logistics, I have delivered solutions for **"Big Four" enterprises** (PwC, Deloitte) and Fintech platforms, always prioritizing Type Safety, Developer Experience (DX), and long-term maintainability.
-
-* 🔭 I’m currently scaling **Transport Management Systems (TMS)** using **Module Federation**.
-* 🌱 I’m constantly exploring **React 19, TanStack Start & Edge Computing**.
-* ⚡ **Philosophy:** "Build systems that survive the chaos of the real world."
+</div>
 
 ---
 
-### 🛠️ Technical Arsenal
+## 👨‍💻 About me
 
-#### 🏗️ Architecture & Core
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Microfrontends](https://img.shields.io/badge/Microfrontends-FF4785?style=for-the-badge&logo=webpack&logoColor=white)
-![Monorepo](https://img.shields.io/badge/Monorepo-333333?style=for-the-badge&logo=turborepo&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+I design and lead web platforms that have to scale: in traffic, in codebase size and in team size.
 
-#### ⚛️ Modern Frontend Ecosystem
-![React 19](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js 15](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TanStack Start](https://img.shields.io/badge/TanStack_Start-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+**8+ years** in commercial software. I started in **cloud infrastructure** at Atos (CI/CD, Docker, Kubernetes, AWS/Azure), moved into **frontend and fullstack**, and for the last few years I have been **leading teams through monolith to microfrontend migrations** for enterprise, telecom, Big Four consulting, e-commerce and logistics.
 
-#### 🎨 UI & Design Systems
-![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Shadcn/UI](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-![Material UI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=for-the-badge&logo=styledcomponents&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-
-#### 🛡️ Testing & Quality (Safety Net)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![Testing Library](https://img.shields.io/badge/RTL-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
-![Eslint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
-
-#### 🔧 Tools & DevOps
-![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
+- 🚆 **Now:** Lead Frontend Engineer at **Deutsche Bahn**. Microfrontends (Module Federation, monorepo), Server-Driven UI, an MUI-based design system and OIDC/OAuth2 with RBAC/ABAC. Leading a team of 5+ engineers.
+- 🚚 **Domain:** logistics and e-commerce. TMS architecture and carrier / marketplace integrations with InPost, DHL, DPD, Allegro, Amazon, Uber and Glovo.
+- 🤖 **AI-augmented engineering:** Claude Code and Cursor every day for architecture prototyping, code review and large TypeScript refactors.
+- ⚡ **Philosophy:** build systems that survive the chaos of the real world.
 
 ---
 
-### 🏆 Key Achievements & Impact
+## 🧭 What I bring
 
-| Domain | Role | Tech Stack Highlights | Strategic Impact |
+| | |
+| :--- | :--- |
+| 🏗️ **Frontend architecture** | Microfrontends (Module Federation, Single-SPA, React alongside Vue/Angular), Server-Driven UI, design systems and tokens, monorepos (Turborepo, Nx), Core Web Vitals |
+| 🔗 **Fullstack / BFF** | NestJS and Express services, PostgreSQL with Prisma/TypeORM, REST, GraphQL, WebSockets, DDD and bounded contexts |
+| 🔐 **Security** | OIDC/OAuth2, RBAC/ABAC, token rotation, route guards, Auth0, Clerk |
+| ☁️ **Platform & delivery** | Docker, Kubernetes, AWS, GitHub Actions / GitLab CI, Playwright quality gates, canary releases per microfrontend |
+| 👥 **Leadership** | Tech lead for teams of 5+ (20+ engineers across initiatives), architecture POCs, code review standards, strict TypeScript, mentoring |
+
+---
+
+## 🏆 Impact in numbers
+
+| Result | How | Where |
+| :--- | :--- | :--- |
+| **40%** faster load time, **50%** smaller JS bundle | SSR/ISR, code splitting, legacy refactor with full functional parity | Nokia |
+| **35%** better Time to Interactive, **25%** less memory | Dynamic loading and render pipeline tuning in a React + Angular/Vue microfrontend setup | PwC |
+| **50%** faster deployments, **60%** fewer regressions | Docker/AWS CI/CD pipelines, Playwright/Cypress E2E strategy | ccFOUND |
+| **30%** better maintainability | TypeScript strict mode and clean architectural boundaries in legacy modules | Limur |
+
+---
+
+## 🏢 Companies I've worked with
+
+| Company | Industry | Role | Focus |
 | :--- | :--- | :--- | :--- |
-| **Global E-Commerce** | **Senior Dev** | Next.js, SSR, Edge Caching | Optimized high-traffic stores (integrations with **Amazon, Allegro**), reducing load times by **40%**. |
-| **Quick Commerce** | **Senior Dev** | React, WebSocket, Maps | Built real-time tracking dashboards similar to **Uber/Glovo** for instant delivery services. |
-| **Fintech / Blockchain** | **Senior Dev** | Wagmi, Ethers.js, Next.js | Developed a secure staking platform with **MetaMask** integration and rigorous security audits. |
-| **Enterprise (Big 4)** | **Consultant** | React, Internal Tools | Modernized internal auditing tools for **PwC & Deloitte**, streamlining processes for thousands of employees. |
+| **Deutsche Bahn** | Rail & mobility | Lead Frontend Engineer | Monolith to microfrontends, SDUI, design system, OIDC + RBAC/ABAC |
+| **Limur** | Logistics & e-commerce | Senior Engineer / Tech Lead | TMS architecture, carrier and marketplace integrations, real-time last-mile tracking |
+| **Parloa** | Conversational AI | Senior Software Engineer | Microfrontend monorepo, SDUI engine on Zod schemas, Auth0/Clerk auth layer |
+| **Nokia** | Telecommunications | Senior React & Next.js Developer | Frontend architecture of an enterprise CRM (DDD, bounded contexts), performance |
+| **GN Group** | Global e-commerce | Senior Next.js Developer | E-commerce platform architecture, checkout and product discovery, API caching |
+| **ccFOUND** | Web3 / knowledge platform | Senior React / Next.js Developer | High-traffic platform, i18n, MetaMask, CI/CD and E2E testing |
+| **PwC** · Big Four | Consulting & audit | Senior Software Engineer | Enterprise apps in a React + legacy Angular/Vue microfrontend architecture |
+| **Deloitte** · Big Four | Consulting | React Developer | Led a small frontend team, built a reusable design system |
+| **IT.focus** | Software house | React Developer | Led frontend on 3 parallel projects: CRM systems and food delivery apps |
+| **Walksee** | PropTech (EU-funded R&D) | Full Stack Developer | 3D virtual tours for Otodom, Morizon, Gratka; NestJS + PostgreSQL microservices |
+| **Atos** | IT services & cloud | Tooling & Cloud Infrastructure Engineer | CI/CD on GitHub Actions, Docker, Kubernetes, AWS/Azure, Bash/Python automation |
 
 ---
+
+## 🛠️ Tech stack
+
+#### ⚛️ Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vue,angular,redux,vite,webpack,tailwind,materialui,styledcomponents,sass,threejs&perline=14" alt="React, Next.js, TypeScript, JavaScript, Vue, Angular, Redux, Vite, Webpack, Tailwind CSS, Material UI, Styled Components, Sass, Three.js" />
+
+![TanStack](https://img.shields.io/badge/TanStack_Start_%26_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+
+#### 🏗️ Architecture
+
+![Module Federation](https://img.shields.io/badge/Module_Federation-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
+![Single-SPA](https://img.shields.io/badge/Single--SPA-2D2D2D?style=flat-square)
+![Server-Driven UI](https://img.shields.io/badge/Server--Driven_UI-6E56CF?style=flat-square)
+![BFF](https://img.shields.io/badge/BFF-Backend_for_Frontend-0F766E?style=flat-square)
+![DDD](https://img.shields.io/badge/DDD-Domain--Driven_Design-374151?style=flat-square)
+![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
+![Nx](https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white)
+
+#### 🔗 Backend & data
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,prisma,graphql" alt="Node.js, NestJS, Express, PostgreSQL, Prisma, GraphQL" />
+
+![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![OIDC / OAuth2](https://img.shields.io/badge/OIDC_%2F_OAuth2-F78C40?style=flat-square&logo=openid&logoColor=white)
+![RBAC / ABAC](https://img.shields.io/badge/RBAC_%2F_ABAC-4B5563?style=flat-square)
+![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+#### ☁️ Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,githubactions,gitlab,nginx,linux,bash,python,powershell,bun,pnpm,git&perline=15" alt="Docker, Kubernetes, AWS, GCP, Azure, GitHub Actions, GitLab CI, Nginx, Linux, Bash, Python, PowerShell, Bun, pnpm, Git" />
+
+#### 🛡️ Testing & quality
+
+<img src="https://skillicons.dev/icons?i=vitest,jest,cypress" alt="Vitest, Jest, Cypress" />
+
+![Playwright](https://img.shields.io/badge/🎭_Playwright-2EAD33?style=flat-square)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
+![MSW](https://img.shields.io/badge/MSW-FF6A33?style=flat-square&logo=mockserviceworker&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+![Biome](https://img.shields.io/badge/Biome-60A5FA?style=flat-square&logo=biome&logoColor=white)
+
+---
+
+<!--
+  FEATURED PROJECTS: uncomment this section once the repositories are public,
+  and pin the same repositories on your profile.
+
+## 🚀 Featured projects
+
+| Project | What it shows | Stack |
+| :--- | :--- | :--- |
+| [tms-microfrontends](https://github.com/junidevs/tms-microfrontends) | Logistics TMS demo: host app + React and Vue remotes, shared design system, NestJS BFF, architecture decision records | Module Federation, Turborepo, NestJS, PostgreSQL, Docker, Playwright |
+| [sdui-engine](https://github.com/junidevs/sdui-engine) | Server-Driven UI: versioned Zod schemas rendered into React components, documented in Storybook, published to npm | TypeScript, Zod, React, Storybook |
+| [carrier-gateway](https://github.com/junidevs/carrier-gateway) | One API over several carriers (sandbox or mocked): adapters, webhooks, retries, idempotency, OpenAPI | NestJS, PostgreSQL, Redis/BullMQ, Docker, Kubernetes |
+
+---
+-->
 
 <div align="center">
 
-### 📈 GitHub Stats
+### 🤝 Let's connect
 
-![Damian's GitHub Stats](https://github-readme-stats.vercel.app/api?username=junidevs&show_icons=true&theme=transparent&hide_border=true&title_color=61DAFB&icon_color=fff&text_color=999)
+Open to conversations about **Lead Frontend**, **Fullstack (TypeScript / Node.js)** and **Frontend Architect** roles.
+Remote or hybrid, EU · B2B or employment.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damian-s-a421281a5/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:damianszczutkowski188@gmail.com)
 
 </div>
